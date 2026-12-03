@@ -1,4 +1,4 @@
-# 求真AI（TruthAI）— Portfolio Website
+# 求真智能（TruthAI）— Portfolio Website
 
 A simple, dependency-free software consulting portfolio site. Single static page,
 no build step, ready to host on GitHub Pages or any static host.

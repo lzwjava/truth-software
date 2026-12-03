@@ -1,5 +1,5 @@
 /* ==========================================================================
-   求真AI（TruthAI）— bilingual (zh / en) support
+   求真智能（TruthAI）— bilingual (zh / en) support
    The page ships with Chinese as the source language. English strings live
    in the EN map below, keyed by the exact Chinese text found in index.html.
    Switching languages swaps text nodes and aria-labels in place; a user-set
@@ -14,8 +14,8 @@
 
   // ---- English dictionary: exact Chinese source text -> English ---------- //
   const EN = {
-    // Brand — 求真AI is written as "TruthAI" in English
-    "求真AI": "TruthAI",
+    // Brand — 求真智能 is written as "TruthAI" in English
+    "求真智能": "TruthAI",
 
     // Navigation
     "服务": "Services",
@@ -43,7 +43,7 @@
     "我们的手艺 —— 把智能转化为解决真实问题的实用、自主系统。": "Our craft. Turn intelligence into useful, autonomous systems that solve real problems.",
     "我们的使命 —— 帮助个人与企业借助 AI 取得更大成就。": "Our purpose. Help individuals and businesses achieve more through AI.",
     "我们的产品 —— 把理解与智能落成可交付、可维护、真正好用的软件。": "Our product. Turn understanding and intelligence into shippable, maintainable, genuinely useful software.",
-    "求真AI是一支 AI 驱动的软件咨询团队：从产品设计到上线运营的整体方案，按 token 使用量计价，与客户一起追求产品工程上的真理。": "TruthAI is an AI-driven consulting team: end-to-end solutions from product design to launch, priced by token usage, pursuing the truth of product engineering with our customers.",
+    "求真智能是一支 AI 驱动的软件咨询团队：从产品设计到上线运营的整体方案，按 token 使用量计价，与客户一起追求产品工程上的真理。": "TruthAI is an AI-driven consulting team: end-to-end solutions from product design to launch, priced by token usage, pursuing the truth of product engineering with our customers.",
     "小程序、iOS / Android、Web、H5 都有成熟交付经验；作为 AI 原生团队，为客户交付项目时，日均消耗 10 亿+ tokens。": "Proven delivery across mini-programs, iOS / Android, Web, and H5; as an AI-native team we consume 1B+ tokens a day when delivering for clients.",
     "我们遵循求真：先想明白问题，再如实说明能做到什么。": "We follow the truth: understand the problem first, then say honestly what we can do. ",
     "前身为平方根科技，2018–2019 年运营，2026 年重启。": "Formerly Square Root Technology, active 2018–2019 and relaunched in 2026.",
@@ -151,7 +151,7 @@
     "《当下与未来》": "\"The Present and the Future\"",
     "，提醒人们警惕房地产泡沫，后移至个人博客更名": " warning people about the property bubble; later I moved it to my personal blog and renamed it ",
     "《中国经济的现状与未来》": "\"The Present and Future of China's Economy\"",
-    "。却因对中国房地产和大环境的勉强信任，加上第一段创业的倦怠、选择结束创业的不甘，还有在意人们的看法、中国环境对失败的不鼓励，还是买了。新房子没住热乎两年，我却因此想明白了：我真正热爱的，是计算机、是学习，是连接、是信任我的家人、用户、朋友和客户。我通过大量使用应用、使用便宜的产品和开源项目的知识、阅读王垠的分享，加上家人亲戚的帮助，以及几份不看学历的外企工作，感受世界的好，渐渐找回信心。人被伤害，是因为相信了不该相信的东西；被深深地欺骗过，也就更珍视点滴的信任——哪怕一个点赞、一次合作。这份痛让我决定：「求真」是活命的教训，不是口号。求真AI 既往不恋，纵情向前——客户给的支持，一半用来偿还创始人剩余的 45 万房贷债务，另一半投资于求真 AI 的事业。": ". Yet I still bought anyway, out of a reluctant trust in China's real estate and the broader environment, plus the burnout of my first startup, the reluctance of choosing to end it, caring too much about what people think, and a Chinese environment that doesn't encourage failure. We never really settled into the new house for two years — and strangely, that loss made things clear: what I truly love is computers, learning, and connecting — the family, users, friends, and clients who trust me. By using countless apps, cheap products and the knowledge of open-source projects, reading Yin Wang's writings, with help from family and relatives, and working several foreign companies that don't care about diplomas, I came to feel the goodness of the world and gradually regained my confidence. People get hurt because they believe things they shouldn't; having been deeply deceived, I now cherish even the smallest trust — a like, a collaboration. This pain made me decide: seeking the truth is a survival lesson, not a slogan. TruthAI lets the past be the past and moves boldly forward — half of the support from clients goes to repaying the founder's remaining 450K mortgage debt, and the other half is invested in building TruthAI.",  
+    "。却因对中国房地产和大环境的勉强信任，加上第一段创业的倦怠、选择结束创业的不甘，还有在意人们的看法、中国环境对失败的不鼓励，还是买了。新房子没住热乎两年，我却因此想明白了：我真正热爱的，是计算机、是学习，是连接、是信任我的家人、用户、朋友和客户。我通过大量使用应用、使用便宜的产品和开源项目的知识、阅读王垠的分享，加上家人亲戚的帮助，以及几份不看学历的外企工作，感受世界的好，渐渐找回信心。人被伤害，是因为相信了不该相信的东西；被深深地欺骗过，也就更珍视点滴的信任——哪怕一个点赞、一次合作。这份痛让我决定：「求真」是活命的教训，不是口号。求真智能 既往不恋，纵情向前——客户给的支持，一半用来偿还创始人剩余的 45 万房贷债务，另一半投资于求真智能 的事业。": ". Yet I still bought anyway, out of a reluctant trust in China's real estate and the broader environment, plus the burnout of my first startup, the reluctance of choosing to end it, caring too much about what people think, and a Chinese environment that doesn't encourage failure. We never really settled into the new house for two years — and strangely, that loss made things clear: what I truly love is computers, learning, and connecting — the family, users, friends, and clients who trust me. By using countless apps, cheap products and the knowledge of open-source projects, reading Yin Wang's writings, with help from family and relatives, and working several foreign companies that don't care about diplomas, I came to feel the goodness of the world and gradually regained my confidence. People get hurt because they believe things they shouldn't; having been deeply deceived, I now cherish even the smallest trust — a like, a collaboration. This pain made me decide: seeking the truth is a survival lesson, not a slogan. TruthAI lets the past be the past and moves boldly forward — half of the support from clients goes to repaying the founder's remaining 450K mortgage debt, and the other half is invested in building TruthAI.",  
     "伤我最深的图：中国房地产 —— 真实的损失，才催生真心的求真。": "The image that hurt me most: China's real estate — only real loss breeds genuine pursuit of truth.",
     "Supported by · 支持过我们的人": "Supported by · The People Who Have Supported Us",
     "这一路走来，靠的不是孤军奋战——以下每一份支持都被记在心里：": "This journey was never a one-man fight — every bit of the support below is remembered in our hearts:",
@@ -168,7 +168,7 @@
     " 的读者以及网友们": "'s readers and netizens",
     "lzwjava.com 的读者以及网友们": "Readers and netizens of lzwjava.com",
     "中国房地产市场走势": "China's real-estate market trend",
-    "求真AI（TruthAI）是一家 AI 原生软件公司，四条业务线：模型训练与推理、AI 转型咨询、AI 应用与智能体开发、一般应用开发（iOS / Android 应用、微信小程序、Web 平台与后台系统、H5 营销与增长活动）。可按 token 或按项目计价；实验室从零训练 GPT-2、部署开源模型、搭建 52 GB 二手 GPU 集群。40+ 交付项目，服务过猿题库、粉笔、江苏卫视，创始团队过往并有星展 DBS、汇丰 HSBC 金融项目经验。": "TruthAI is an AI-native software company with four business lines: model training & inference, AI transformation consulting, AI application & agent development, and general application development (iOS/Android apps, WeChat mini-programs, Web platforms & admin systems, H5 marketing & growth campaigns). Priced per token or per project; the lab trains GPT-2 from scratch, deploys open-source models, and has built a 52 GB second-hand GPU cluster. 40+ delivered projects for clients including Yuanti Ku, Fenbi, and Jiangsu TV, plus financial project experience with DBS and HSBC.", 
+    "求真智能（TruthAI）是一家 AI 原生软件公司，四条业务线：模型训练与推理、AI 转型咨询、AI 应用与智能体开发、一般应用开发（iOS / Android 应用、微信小程序、Web 平台与后台系统、H5 营销与增长活动）。可按 token 或按项目计价；实验室从零训练 GPT-2、部署开源模型、搭建 52 GB 二手 GPU 集群。40+ 交付项目，服务过猿题库、粉笔、江苏卫视，创始团队过往并有星展 DBS、汇丰 HSBC 金融项目经验。": "TruthAI is an AI-native software company with four business lines: model training & inference, AI transformation consulting, AI application & agent development, and general application development (iOS/Android apps, WeChat mini-programs, Web platforms & admin systems, H5 marketing & growth campaigns). Priced per token or per project; the lab trains GPT-2 from scratch, deploys open-source models, and has built a 52 GB second-hand GPU cluster. 40+ delivered projects for clients including Yuanti Ku, Fenbi, and Jiangsu TV, plus financial project experience with DBS and HSBC.", 
     "创始团队的学术背景——计算机系统工程硕士（在读）、高等自学考试计算机应用专业（在读），以及数字媒体艺术本科（就读一年）。": "The founding team's academic background — an MSCSE (in progress), a self-taught Computer Application associate degree (in progress), and a Digital Media Arts bachelor's (studied for one year).",
     "加州科技大学 CSTU": "California Science and Technology University (CSTU)",
     "广东外语外贸大学": "Guangdong University of Foreign Studies",
@@ -290,7 +290,7 @@
     "关于": "About",
     "随时协作 · 做值得做的事 · 打持久战": "Collaborate as we go · Build what matters · Play the long game",
     "我们信奉什么": "What We Believe",
-    "求真AI不是「卖代码」或「卖 AI tokens」的公司。": "TruthAI is not a company that sells code or AI tokens.",
+    "求真智能不是「卖代码」或「卖 AI tokens」的公司。": "TruthAI is not a company that sells code or AI tokens.",
     "我们追求对计算机科学、工程与业务的深入理解，": "We pursue a deep understanding of computer science, engineering, and business,",
     "构建值得存在的软件，服务真实的用户，并与愿意长期一起创造价值的人协作。": "build software that deserves to exist, serve real users, and collaborate with people who want to create real value over many years.",
     "求真 · 随时协作": "Truth First · Collaborate as We Go",
@@ -502,9 +502,9 @@
     "应用开发": "Development",
     "实验室": "Lab",
     "模型训练与推理 · AI 转型咨询 · AI 应用与智能体 · 一般应用开发": "Model Training & Inference · AI Transformation Consulting · AI Apps & Agents · General Development",
-    "求真AI是一家 AI 原生软件公司，四条业务线：模型训练与推理、AI 转型咨询、AI 应用与智能体开发、一般应用开发。": "TruthAI is an AI-native software company with four business lines: model training & inference, AI transformation consulting, AI application & agent development, and general application development.",
+    "求真智能是一家 AI 原生软件公司，四条业务线：模型训练与推理、AI 转型咨询、AI 应用与智能体开发、一般应用开发。": "TruthAI is an AI-native software company with four business lines: model training & inference, AI transformation consulting, AI application & agent development, and general application development.",
     "从最底层的模型训练到最终用户的应用，可按 token 使用量计价，也可按项目整体计价——每一笔费用都看得懂，每一项能力都有案例或实验可查。": "From low-level model training to end-user applications, you can be priced by token usage or by the whole project — every charge is clear, and every capability can be verified by a case study or experiment.",
-    "四条业务线背后是同一个求真团队：一个人运营的实验室从零训练 GPT-2、部署开源模型、搭建 52 GB 二手 GPU 集群；一支 AI 原生团队把日均 10 亿+ tokens 用在每个交付项目上。40+ 交付项目，服务过猿题库、粉笔、江苏卫视，创始团队过往并有星展 DBS、汇丰 HSBC 金融项目经验。": "One truth-first team behind all four lines: a one-person lab that pretrains GPT-2s from scratch and serves open models on a 52 GB second-hand GPU cluster; an AI-native team spending 1B+ tokens a day on every engagement. 40+ projects delivered for Yuanfudao, Fenbi, and Jiangsu TV, plus DBS and HSBC banking experience from the founding team's past.",
+    "四条业务线背后是同一个求真团队：求真智能团队从零训练 GPT-2、部署开源模型、搭建 52 GB 二手 GPU 集群；一支 AI 原生团队把日均 10 亿+ tokens 用在每个交付项目上。40+ 交付项目，服务过猿题库、粉笔、江苏卫视，创始团队过往并有星展 DBS、汇丰 HSBC 金融项目经验。": "One truth-first team behind all four lines: the TruthAI team that pretrains GPT-2s from scratch and serves open models on a 52 GB second-hand GPU cluster; an AI-native team spending 1B+ tokens a day on every engagement. 40+ projects delivered for Yuanfudao, Fenbi, and Jiangsu TV, plus DBS and HSBC banking experience from the founding team's past.",
     "四条业务线": "Four Business Lines",
     "四条业务线，一个求真标准": "Four business lines, one truth-first standard",
     "从最底层的模型训练，到最终用户的应用开发——每一项能力都有案例或实验可查，每一行收费都看得懂。": "From low-level model training to end-user application development — every capability has a case study or experiment, and every charge is clear.",
@@ -606,11 +606,11 @@
     "组装 RTX 4070 工作站，完成 DeepLearning.AI 机器学习与深度学习专项，复现约 30 个 ML 项目，开始认真做微调与预训练。": "Assembled the RTX 4070 workstation, finished the DeepLearning.AI ML and DL specializations, re-implemented ~30 ML projects, and started fine-tuning and pretraining small models in earnest.",
     "银行 AI 工程实践（HSBC）": "AI engineering at a bank (HSBC)",
     "20 个定制 AI 智能体、400 个可复用脚本、1,800 篇文档；企业编程助手使用量前 6%；AIPlayer 贡献奖；80 人技术演讲。": "20 custom AI agents, 400 reusable scripts, 1,800 docs; top 6% in enterprise coding-assistant usage; AIPlayer Contribution Award; a technical talk for 80 people.",
-    "Truth Lab 与求真AI": "Truth Lab & TruthAI",
-    "训练 SEC-EDGAR-GPT、搭建 52 GB 二手 GPU 集群、消耗 10B token；重启求真AI四条业务线。": "Trained SEC-EDGAR-GPT, built a 52 GB second-hand GPU cluster, consumed 10B tokens; relaunched TruthAI with four business lines.",
+    "Truth Lab 与求真智能": "Truth Lab & TruthAI",
+    "训练 SEC-EDGAR-GPT、搭建 52 GB 二手 GPU 集群、消耗 10B token；重启求真智能四条业务线。": "Trained SEC-EDGAR-GPT, built a 52 GB second-hand GPU cluster, consumed 10B tokens; relaunched TruthAI with four business lines.",
 
     // ---- Footer ----
-    "求真AI · 模型训练与推理 · AI 转型咨询 · AI 应用与智能体 · 一般应用开发": "TruthAI · Model Training & Inference · AI Transformation · AI Apps & Agents · General Development",
+    "求真智能 · 模型训练与推理 · AI 转型咨询 · AI 应用与智能体 · 一般应用开发": "TruthAI · Model Training & Inference · AI Transformation · AI Apps & Agents · General Development",
 
     // ---- Works cards I (previously untranslated) ----
     "自研金融小模型：用 SEC EDGAR 年报（10-K）、季报（10-Q）与临时公告（8-K）语料，从零训练 GPT-2 124M 模型。": "Proprietary financial model trained from scratch on SEC EDGAR annual (10-K), quarterly (10-Q), and current (8-K) filings — a GPT-2 124M model.",

@@ -1,2 +1,2 @@
-# TruthAI (求真AI)
+# TruthAI (求真智能)
 
