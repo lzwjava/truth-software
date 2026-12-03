@@ -200,7 +200,7 @@ body {
 
 .hero__pillars {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 22px;
   margin: 0 0 30px;
   padding-top: 6px;
@@ -470,6 +470,10 @@ body {
   margin: 0;
   font-size: 14px;
   color: var(--ink-soft);
+}
+
+@media (max-width: 1100px) {
+  .hero__pillars { grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (max-width: 900px) {
