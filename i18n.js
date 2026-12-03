@@ -30,9 +30,9 @@
     "可按token计费，随时协作——": "Pay per token, collaborate anytime —",
     "你的技术合伙人，一起打造产品，探索求真": "your technical partner — building products, exploring the truth together.",
 
-    // Rebrand — five pillars (Seek Truth · Train Models · Build Agents · Empower People · Make Software)
+    // Rebrand — five pillars (Seek Truth · Train Models · Build Agents · Make Software · Empower People)
     "可按token计费，随时协作——你的技术合伙人，一起打造产品，探索求真。": "Pay per token, collaborate anytime — your technical partner — building products, exploring the truth together.",
-    "求真 · 训练模型 · 构建智能体 · 赋能于人 · 打造软件": "Seek Truth · Train Models · Build Agents · Empower People · Make Software",
+    "求真 · 训练模型 · 构建智能体 · 打造软件 · 赋能于人": "Seek Truth · Train Models · Build Agents · Make Software · Empower People",
     "求真": "Seek Truth",
     "训练模型": "Train Models",
     "构建智能体": "Build Agents",
