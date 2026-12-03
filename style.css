@@ -161,16 +161,17 @@ body {
 }
 
 .hero__title {
-  font-size: clamp(34px, 6vw, 56px);
-  line-height: 1.25;
+  /* five-item slogan — sized so it stays on one row inside the 1032px container */
+  font-size: clamp(15px, 3.05vw, 37px);
+  line-height: 1.3;
   margin: 0 0 20px;
   font-weight: 800;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.3px;
 }
 
-/* English hero title is much longer than Chinese — balance size vs. line count */
+/* English hero title is much longer than Chinese — keep it on one row too */
 .hero__title:lang(en) {
-  font-size: clamp(21px, 3.6vw, 40px);
+  font-size: clamp(15px, 1.9vw, 27px);
   line-height: 1.3;
 }
 
