@@ -209,6 +209,7 @@
     "前端顾问": "Front-end Consultant",
     "负责前端架构与重点项目，服务小猿搜题、BitEDU 等客户；从事过 GIS 地图与互联网医疗等行业，10 年行业经验。": "Leads front-end architecture and key projects for clients such as Xiaoyuan Souti and BitEDU; has worked across industries including GIS mapping and internet healthcare; 10 years of industry experience.",
     "张睿修": "Zhang Ruixiu",
+    "联合创始人 / AI 研究": "Co-founder / AI Research",
     "AI 研究实习生": "AI Research Intern",
     "北京师范大学附属实验中学国际部高二学生，托福 108。研究兴趣：异构推理（heterogeneous inference）、低延迟 GEMM 内核与推理加速——做过 Qwen3.8-27B NVFP4 跨卡部署、Blackwell SM120 低延迟 GEMM、FreeToken 推理优化（单卡 17.8 → 36.7 tok/s）。": "A Grade 11 student in the International Division of the Experimental High School Attached to Beijing Normal University; TOEFL 108. Research interests: heterogeneous inference, low-latency GEMM kernels, and inference acceleration — worked on cross-card Qwen3.8-27B NVFP4 deployment, a Blackwell SM120 low-latency GEMM, and FreeToken inference optimization (17.8 → 36.7 tok/s on one card).",
     "个人主页": "Homepage",
