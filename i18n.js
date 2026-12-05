@@ -215,7 +215,7 @@
     "个人主页": "Homepage",
     "采访（10 万+）": "Interview (100k+ reads)",
     "Thomas Yeung": "Thomas Yeung",
-    "香港中学生，Axono（一个轻量级 AI 推理库）的核心开发者。曾参加 2024 年第六届 IKCEST“一带一路”国际大数据竞赛和第十届百度与西安交通大学大数据竞赛，在 1700 多支参赛队伍中排名第 17。拥有多年 AI 基础设施经验。": "A Hong Kong high-school student and the core developer of Axono, a lightweight AI inference library. Competed in the 6th IKCEST International Big Data Competition (2024) and the 10th Baidu & Xi'an Jiaotong University Big Data Competition, ranking 17th out of 1,700+ teams. Years of experience in AI infrastructure.",
+    "香港中学生，Axono（一个轻量级 AI 推理库）的核心开发者。在 IEEE AICAS 2026 Grand Challenge 上以第二作者发表论文。拥有多年 AI 基础设施经验。": "A Hong Kong high-school student and the core developer of Axono, a lightweight AI inference library. Co-authored a paper (second author) in the IEEE AICAS 2026 Grand Challenge. Years of experience in AI infrastructure.",
     "Axono（GitHub）": "Axono (GitHub)",
 
     // How we work
