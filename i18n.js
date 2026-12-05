@@ -50,7 +50,7 @@
     "获取项目报价": "Get a Project Quote",
     "查看案例 ↓": "View Case Studies ↓",
     "历史交付项目": "Projects Delivered",
-    "人（含实习生）· 过往平均 10 人": "people (incl. intern) · past average 10",
+    "人 · 过往平均 10 人": "people · past average 10",
 
     // Services
     "我们能做什么": "What We Do",
@@ -189,14 +189,14 @@
 
     // Team
     "核心团队": "Core Team",
-    "团队当前 4 人（含实习生），过往平均 10 人：前端、后端、iOS、Android、小程序工程师与 UI/UX 设计师。": "The team is currently 4 people (incl. intern), averaging 10 people in the past: front-end, back-end, iOS, Android, mini-program engineers, and UI/UX designers.",
+    "团队当前 4 人，过往平均 10 人：前端、后端、iOS、Android、小程序工程师与 UI/UX 设计师。": "The team is currently 4 people, averaging 10 people in the past: front-end, back-end, iOS, Android, mini-program engineers, and UI/UX designers.",
     "大四实习生 · 江西应用科技学院": "4th-Year Intern · Jiangxi University of Applied Science",
     "大四实习生 · 江西应用科技学院 · 智能科学与技术": "4th-Year Intern · Jiangxi University of Applied Science · Intelligent Science & Technology",
     "2023.09–2027.06 就读于江西应用科技学院智能科学与技术专业（本科），主修 Python、数据结构、MySQL、机器学习、深度学习等课程。": "Studying Intelligent Science and Technology (Bachelor's) at Jiangxi University of Applied Science (Sep 2023 – Jun 2027), with coursework in Python, data structures, MySQL, machine learning, and deep learning.",
     "2026.08–2026.10 参与「AI 模拟面试助手」后端研发：设计 MySQL 业务数据模型，开发 20+ FastAPI 接口并与 Vue3 联调，设计可插拔 AI Provider 抽象层（在线与离线引擎自动降级）。持人工智能训练师（高级）证书。": "Participated as a backend developer on the \"AI Mock Interview Assistant\" (Aug–Oct 2026): designed the MySQL business data model, built 20+ FastAPI endpoints integrated with a Vue3 front-end, and designed a pluggable AI Provider abstraction with automatic fallback between online and offline engines. Holds an AI Trainer (Advanced) certification.",
     "江西应用科技学院智能科学与技术专业大四学生，主修数据结构、计算机网络、操作系统、数据库原理、编译原理、机器学习与深度学习等课程。": "A 4th-year student majoring in Intelligent Science and Technology at Jiangxi University of Applied Science, with coursework in data structures, computer networks, operating systems, database principles, compiler principles, machine learning, and deep learning.",
     "实习中独立完成「AI 模拟面试助手」全栈研发（Vue3 + FastAPI + MySQL，接入 DeepSeek 大模型 API）与跨模态撮合引擎（46 项端到端测试全通过），掌握提示词工程与 Agent / RAG 范式；持人工智能训练师（三级）与 CET-4 证书。": "During internships, independently built the full-stack \"AI Mock Interview Assistant\" (Vue3 + FastAPI + MySQL, integrated with the DeepSeek LLM API) and a cross-modal matching engine (46 end-to-end tests all passing); skilled in prompt engineering and Agent / RAG patterns; holds AI Trainer (Level 3) and CET-4 certifications.",
-    "大二实习生 · Monash University · 计算机科学": "2nd-Year Intern · Monash University · Computer Science",
+    "联合创始人 / Monash University · 计算机科学": "Co-founder / Monash University · Computer Science",
     "莫那什大学（QS 36）计算机科学学士在读，海外生活 3 年多，雅思 6.5。": "Pursuing a Bachelor of Computer Science at Monash University (QS 36); lived overseas for over three years; IELTS 6.5.",
     "曾在成都囤鼠科技有限公司任数据分析实习生（2025.10–2025.11）：Python 批量抓取清洗海外院校项目数据，编写可复跑的数据管道（checkpoint + 异常日志），结合 Excel 透视表与 SQL 核对交付；另有 TypeScript / RxJS、Kotlin / Jetpack Compose、Python 等项目实践。": "Data analysis intern at Chengdu Tunshu Technology (Oct–Nov 2025): scraped and cleaned overseas university program data with Python, built rerunnable data pipelines (checkpoints + error logs), and validated deliverables with Excel pivot tables and SQL. Additional project work in TypeScript / RxJS, Kotlin / Jetpack Compose, and Python.",
     "李智维": "Li Zhiwei",
@@ -210,7 +210,7 @@
     "负责前端架构与重点项目，服务小猿搜题、BitEDU 等客户；从事过 GIS 地图与互联网医疗等行业，10 年行业经验。": "Leads front-end architecture and key projects for clients such as Xiaoyuan Souti and BitEDU; has worked across industries including GIS mapping and internet healthcare; 10 years of industry experience.",
     "张睿修": "Zhang Ruixiu",
     "联合创始人 / AI 研究": "Co-founder / AI Research",
-    "AI 研究实习生": "AI Research Intern",
+
     "北京师范大学附属实验中学国际部高二学生，托福 108。研究兴趣：异构推理（heterogeneous inference）、低延迟 GEMM 内核与推理加速——做过 Qwen3.8-27B NVFP4 跨卡部署、Blackwell SM120 低延迟 GEMM、FreeToken 推理优化（单卡 17.8 → 36.7 tok/s）。": "A Grade 11 student in the International Division of the Experimental High School Attached to Beijing Normal University; TOEFL 108. Research interests: heterogeneous inference, low-latency GEMM kernels, and inference acceleration — worked on cross-card Qwen3.8-27B NVFP4 deployment, a Blackwell SM120 low-latency GEMM, and FreeToken inference optimization (17.8 → 36.7 tok/s on one card).",
     "个人主页": "Homepage",
     "采访（10 万+）": "Interview (100k+ reads)",
